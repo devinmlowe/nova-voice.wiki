@@ -1,6 +1,6 @@
 # Nova Voice
 
-A locally-hosted, full-duplex voice assistant for the Mac mini M4 (10-core, 24 GB) — a local equivalent of OpenAI's GPT-Live, driven by the research synthesis on [[Home]] and built with bot attribution per fleet policy.
+A locally-hosted, full-duplex voice assistant for the Mac mini M4 (10-core, 24 GB) — a local equivalent of OpenAI's GPT-Live, driven by the research synthesis in [[Cascade-Local-Voice]] and built with bot attribution per fleet policy.
 
 ## Goal
 
